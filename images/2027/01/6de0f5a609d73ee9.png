@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" width="1120" height="340" role="img" aria-label="笔记大师本地优先全能工作台">
+  <defs>
+    <linearGradient id="nmBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="52%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#0f2937"/>
+    </linearGradient>
+    <linearGradient id="nmAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="nmCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="nmGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="340" rx="18" fill="url(#nmBg)"/>
+  <rect width="1120" height="340" rx="18" fill="url(#nmGrid)"/>
+  <circle cx="950" cy="68" r="172" fill="#38bdf8" fill-opacity="0.10"/>
+  <circle cx="820" cy="300" r="145" fill="#34d399" fill-opacity="0.09"/>
+  <rect x="48" y="42" width="150" height="28" rx="14" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <text x="123" y="61" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5" font-weight="600" fill="#7dd3fc">NOTE MASTER · UTOOLS</text>
+  <text x="48" y="128" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="38" font-weight="800" fill="#f8fafc">笔记大师 · 全能力工作台</text>
+  <text x="48" y="168" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="17" fill="#cbd5e1">双模排版 · 白板手绘混排 · 附件直开预览 · 本地加密同步</text>
+  <rect x="48" y="196" width="220" height="4" rx="2" fill="url(#nmAccent)"/>
+  <g transform="translate(48,226)">
+    <rect width="138" height="66" rx="12" fill="url(#nmCard)" stroke="#334155"/>
+    <text x="16" y="27" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" fill="#94a3b8">内置排版主题</text>
+    <text x="16" y="52" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="700" fill="#38bdf8">16 套</text>
+    <rect x="154" width="144" height="66" rx="12" fill="url(#nmCard)" stroke="#334155"/>
+    <text x="170" y="27" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" fill="#94a3b8">画布对象 / 脑图</text>
+    <text x="170" y="52" font-family="system-ui,-apple-system,sans-serif" font-size="21" font-weight="700" fill="#a5b4fc">14+ / 7 种</text>
+    <rect x="314" width="150" height="66" rx="12" fill="url(#nmCard)" stroke="#334155"/>
+    <text x="330" y="27" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" fill="#94a3b8">端到端加密</text>
+    <text x="330" y="52" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" fill="#34d399">AES-256</text>
+  </g>
+  <g transform="translate(658,48)">
+    <rect width="414" height="244" rx="16" fill="url(#nmCard)" stroke="#334155" stroke-width="1.2"/>
+    <circle cx="22" cy="22" r="5" fill="#fb7185"/>
+    <circle cx="38" cy="22" r="5" fill="#fbbf24"/>
+    <circle cx="54" cy="22" r="5" fill="#34d399"/>
+    <text x="74" y="26" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" fill="#94a3b8">note-master.workspace</text>
+    <rect x="22" y="46" width="160" height="58" rx="10" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="102" y="72" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#e0f2fe">双模 Markdown</text>
+    <text x="102" y="92" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#7dd3fc">零闪烁 · 历史 Diff</text>
+    <rect x="232" y="46" width="160" height="58" rx="10" fill="#f43f5e" fill-opacity="0.16" stroke="#fb7185" stroke-opacity="0.6"/>
+    <text x="312" y="72" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#ffe4e6">全对象交互白板</text>
+    <text x="312" y="92" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#fda4af">表格 · 脑图 · 压感笔</text>
+    <path d="M 182 75 L 228 75" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="4 3"/>
+    <path d="M 102 104 L 102 146 M 312 104 L 312 146" stroke="#64748b" stroke-width="1.6"/>
+    <rect x="22" y="148" width="370" height="72" rx="12" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.55"/>
+    <text x="42" y="176" font-family="system-ui,-apple-system,sans-serif" font-size="13.5" font-weight="700" fill="#d1fae5">本地优先同步底座 · Local Vault + WebDAV</text>
+    <text x="42" y="200" font-family="system-ui,-apple-system,sans-serif" font-size="11.5" fill="#a7f3d0">任务双向勾选 · 闪念 12 周热力图 · 8 大类附件直开</text>
+  </g>
+</svg>
